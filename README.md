@@ -27,7 +27,7 @@
 将本仓库克隆到 `mpv-lazy` 安装目录下作为 `portable_config` 即可：
 
 ```powershell
-git clone https://github.com/unfallingsnow/mvp_config.git "C:\Program Files\mpv-lazy\portable_config"
+git clone https://github.com/tinytimber/mvp_config.git "C:\Program Files\mpv-lazy\portable_config"
 ```
 
 > 若放在 `C:\Program Files` 下，请确保对 `portable_config` 目录授予当前用户写入权限，以便保存播放进度与缓存：
