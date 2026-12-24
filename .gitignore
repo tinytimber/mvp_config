@@ -1,0 +1,8 @@
+# 运行时缓存与播放历史（不上传）
+_cache/
+saved-props.json
+playlist_temp.mpl
+
+# 备份与日志
+*.bak
+*.log
